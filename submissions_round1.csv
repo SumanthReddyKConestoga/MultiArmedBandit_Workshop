@@ -1,0 +1,3 @@
+timestamp,name,strategy,steps,seed_env,seed_agent,epsilon,total_reward,avg_reward,best_arm_found
+2026-06-26T14:19:00.489640,Sumanth Reddy Konannagari,eps=0.05_fixed,2000,42,9040660,0.05,1872,0.936,5
+2026-06-26T11:06:42.753874,Sumanth Reddy Konannagari,eps=0.05_fixed,2000,42,9040660,0.05,1872,0.936,5
